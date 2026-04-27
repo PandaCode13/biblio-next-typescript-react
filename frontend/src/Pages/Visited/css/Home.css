@@ -1,0 +1,24 @@
+:root {
+  --primary-color: #4caf50;
+  --secondary-color: #333;
+  --background-color: #f4f4f4;
+  --text-color: #333;
+
+  --font-titre: "Montserrat", sans-serif;
+  --font-texte: "Roboto", sans-serif;
+  --font-liens: "Poppins", sans-serif;
+
+  --gradient-titre: linear-gradient(45deg, #4caf50, #81c784);
+}
+
+main {
+    padding: 20px;
+    margin: 2px 5px;
+    background-color: var(--background-color);
+}
+
+.welcome {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 40px;
+}

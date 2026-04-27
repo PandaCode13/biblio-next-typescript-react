@@ -1,0 +1,150 @@
+:root {
+  --primary-color: #4caf50;
+  --secondary-color: #333;
+  --background-color: #f4f4f4;
+  --text-color: #333;
+
+  --font-titre: "Montserrat", sans-serif;
+  --font-texte: "Roboto", sans-serif;
+  --font-liens: "Poppins", sans-serif;
+
+  --gradient-titre: linear-gradient(45deg, #4caf50, #81c784);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+  padding: 10px 20px;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  border-radius: 360px;
+  height: 40px;
+  margin-right: 15px;
+  position: relative;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.navbar-title {
+  font-family: var(--font-titre);
+  font-size: 24px;
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+}
+
+.nav-menu .btn-primary {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav-menu .btn-primary:hover {
+  color: var(--primary-color);
+  background-color: #555;
+}
+
+.nav-menu .nav-links {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-family: var(--font-liens);
+  transition: all ease-in-out color 0.3s, border-bottom 1s to right, transform 0.3s ease-in-out;
+}
+
+.nav-menu .nav-links:hover {
+  color: var(--secondary-color);
+  opacity: 0.888;
+  /* apparition depuis la droite */
+  transform: translateX(10px);
+  border-bottom: 2px solid var(--background-color);
+}
+
+/* Responsive Design pour les appareils mobiles */
+@media (max-width: 768px) {
+  .nav-menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-menu .nav-links {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .nav-menu .btn-primary {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Responsive Design pour les appareils du type tablette */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .nav-menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-menu .nav-links {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .nav-menu .btn-primary {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Styles pour les appareils de grande taille (desktop ++) */
+@media (min-width: 1025px) {
+  .nav-menu {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .nav-menu .nav-links {
+    margin-right: 20px;
+    margin-bottom: 0;
+  }
+
+  .nav-menu .btn-primary {
+    width: auto;
+    text-align: center;
+  }
+}
